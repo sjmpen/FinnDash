@@ -1,6 +1,6 @@
 {
  "tab": "stocks",
- "generated": "2026-12-02T14:11:41.459Z",
+ "generated": "2026-12-03T04:59:22.695Z",
  "series": {
   "helsinki.omxh25": {
    "id": "helsinki.omxh25",
@@ -11,7 +11,7 @@
     "name": "Nasdaq",
     "table": "OMXH25",
     "url": "https://www.nasdaq.com/european-market-activity/indexes/omxh25",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "data": [
     ["2016-12-09", 3600.53],
@@ -929,7 +929,8 @@
     ["2026-11-26", 5994.73],
     ["2026-11-27", 6059.73],
     ["2026-11-30", 6091.4],
-    ["2026-12-01", 6166.47]
+    ["2026-12-01", 6166.47],
+    ["2026-12-02", 6180.41]
    ]
   },
   "helsinki.omxhpi": {
@@ -941,7 +942,7 @@
     "name": "Nasdaq",
     "table": "OMXHPI",
     "url": "https://www.nasdaq.com/european-market-activity/indexes/omxhpi",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "data": [
     ["2016-12-09", 8692.82],
@@ -1859,7 +1860,8 @@
     ["2026-11-26", 12509.21],
     ["2026-11-27", 12667.71],
     ["2026-11-30", 12775.2],
-    ["2026-12-01", 12929.22]
+    ["2026-12-01", 12929.22],
+    ["2026-12-02", 12941.45]
    ]
   },
   "helsinki.omxhgi": {
@@ -1871,7 +1873,7 @@
     "name": "Nasdaq",
     "table": "OMXHGI",
     "url": "https://www.nasdaq.com/european-market-activity/indexes/omxhgi",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "data": [
     ["2016-12-09", 19729.4],
@@ -2788,7 +2790,8 @@
     ["2026-11-26", 43920.74],
     ["2026-11-27", 44477.25],
     ["2026-11-30", 44854.63],
-    ["2026-12-01", 45395.43]
+    ["2026-12-01", 45395.43],
+    ["2026-12-02", 45438.41]
    ]
   },
   "markets.omxs30": {
@@ -2800,7 +2803,7 @@
     "name": "Nasdaq",
     "table": "OMXS30",
     "url": "https://www.nasdaq.com/european-market-activity/indexes/omxs30",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "data": [
     ["2016-12-09", 1534.27],
@@ -3717,7 +3720,8 @@
     ["2026-11-25", 3188.11],
     ["2026-11-26", 3251.38],
     ["2026-11-27", 3297.69],
-    ["2026-12-01", 3312.21]
+    ["2026-12-01", 3312.21],
+    ["2026-12-02", 3335.31]
    ]
   },
   "markets.omxc25": {
@@ -3729,7 +3733,7 @@
     "name": "Nasdaq",
     "table": "OMXC25",
     "url": "https://www.nasdaq.com/european-market-activity/indexes/omxc25",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "data": [
     ["2016-12-23", 1007.37],
@@ -4644,7 +4648,8 @@
     ["2026-11-26", 1955.27],
     ["2026-11-27", 1974.73],
     ["2026-11-30", 1968.66],
-    ["2026-12-01", 2010.53]
+    ["2026-12-01", 2010.53],
+    ["2026-12-02", 2035.48]
    ]
   },
   "markets.omxn40": {
@@ -4656,7 +4661,7 @@
     "name": "Nasdaq",
     "table": "OMXN40",
     "url": "https://www.nasdaq.com/european-market-activity/indexes/omxn40",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "data": [
     ["2016-12-09", 1448.74],
@@ -5590,7 +5595,8 @@
     ["2026-11-26", 2622.2],
     ["2026-11-27", 2655.84],
     ["2026-11-30", 2666.44],
-    ["2026-12-01", 2693.77]
+    ["2026-12-01", 2693.77],
+    ["2026-12-02", 2710.08]
    ]
   },
   "markets.ndx": {
@@ -5602,7 +5608,7 @@
     "name": "Nasdaq",
     "table": "NDX",
     "url": "https://www.nasdaq.com/market-activity/index/ndx",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "data": [
     ["2016-12-09", 4895.9],
@@ -6522,7 +6528,8 @@
     ["2026-11-25", 26046.9],
     ["2026-11-27", 26726.39],
     ["2026-11-30", 27065.43],
-    ["2026-12-01", 27523.77]
+    ["2026-12-01", 27523.77],
+    ["2026-12-02", 27367.56]
    ]
   },
   "ownership.foreign": {
@@ -7251,12 +7258,12 @@
    "id": "helsinki.returns",
    "label": "Indeksien tuotot",
    "unit": "%",
-   "period": "2026-12-01",
+   "period": "2026-12-02",
    "source": {
     "name": "Nasdaq",
     "table": "OMXH25",
     "url": "https://www.nasdaq.com/european-market-activity/indexes/omxh25",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "columns": {
     "d1": "Päivä, %",
@@ -7271,36 +7278,36 @@
      "key": "omxh25",
      "label": "OMX Helsinki 25",
      "values": {
-      "d1": 1.2,
-      "w1": 3.6,
-      "m1": -0.4,
-      "ytd": 8.1,
-      "y1": 13.4,
-      "y5": 13.6
+      "d1": 0.2,
+      "w1": 5.3,
+      "m1": -0.5,
+      "ytd": 8.4,
+      "y1": 13.6,
+      "y5": 14.9
      }
     },
     {
      "key": "omxhpi",
      "label": "OMX Helsinki (kaikki osakkeet)",
      "values": {
-      "d1": 1.2,
-      "w1": 3.8,
-      "m1": -0.1,
-      "ytd": 4.8,
-      "y1": 9.8,
-      "y5": 3.2
+      "d1": 0.1,
+      "w1": 5.8,
+      "m1": -0.4,
+      "ytd": 4.9,
+      "y1": 9.7,
+      "y5": 4.3
      }
     },
     {
      "key": "omxhgi",
      "label": "OMX Helsinki, osingot sijoitettuna",
      "values": {
-      "d1": 1.2,
-      "w1": 3.8,
-      "m1": -0.1,
-      "ytd": 9,
-      "y1": 14.2,
-      "y5": 29.6
+      "d1": 0.1,
+      "w1": 5.8,
+      "m1": -0.4,
+      "ytd": 9.1,
+      "y1": 14.1,
+      "y5": 31
      }
     }
    ]
@@ -7309,12 +7316,12 @@
    "id": "markets.returns",
    "label": "Indeksien tuotot",
    "unit": "%",
-   "period": "2026-12-01",
+   "period": "2026-12-02",
    "source": {
     "name": "Nasdaq",
     "table": "OMXS30",
     "url": "https://www.nasdaq.com/european-market-activity/indexes/omxs30",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "columns": {
     "d1": "Päivä, %",
@@ -7329,48 +7336,48 @@
      "key": "omxs30",
      "label": "OMX Stockholm 30",
      "values": {
-      "d1": 0.4,
-      "w1": 3.1,
-      "m1": 1.2,
-      "ytd": 14.9,
-      "y1": 19,
-      "y5": 44.6
+      "d1": 0.7,
+      "w1": 4.6,
+      "m1": 1.5,
+      "ytd": 15.7,
+      "y1": 19.8,
+      "y5": 47.4
      }
     },
     {
      "key": "omxc25",
      "label": "OMX Copenhagen 25",
      "values": {
-      "d1": 2.1,
-      "w1": 3.2,
-      "m1": 1.8,
-      "ytd": 10.2,
-      "y1": 14.7,
-      "y5": 5.9
+      "d1": 1.2,
+      "w1": 5.6,
+      "m1": 2.5,
+      "ytd": 11.6,
+      "y1": 15.9,
+      "y5": 10
      }
     },
     {
      "key": "omxn40",
      "label": "OMX Nordic 40",
      "values": {
-      "d1": 1,
-      "w1": 3.6,
+      "d1": 0.6,
+      "w1": 5.5,
       "m1": 0.7,
-      "ytd": 7.2,
-      "y1": 11.9,
-      "y5": 14.8
+      "ytd": 7.8,
+      "y1": 12.7,
+      "y5": 17.2
      }
     },
     {
      "key": "ndx",
      "label": "Nasdaq-100 (USA)",
      "values": {
-      "d1": 1.7,
-      "w1": 5,
-      "m1": -3,
-      "ytd": 9,
-      "y1": 8.6,
-      "y5": 73.3
+      "d1": -0.6,
+      "w1": 5.1,
+      "m1": -2.2,
+      "ytd": 8.4,
+      "y1": 7.1,
+      "y5": 71.1
      }
     }
    ]
@@ -7379,12 +7386,12 @@
    "id": "sectors.returns",
    "label": "Toimialaindeksien tuotot",
    "unit": "%",
-   "period": "2026-12-01",
+   "period": "2026-12-02",
    "source": {
     "name": "Nasdaq",
     "table": "Helsingin toimialaindeksit (PI)",
     "url": "https://www.nasdaq.com/european-market-activity/stocks/screener?exchange=HEL",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "columns": {
     "m1": "Kuukausi, %",
@@ -7396,27 +7403,27 @@
      "key": "Technology",
      "label": "Teknologia",
      "values": {
-      "m1": -0.1,
-      "ytd": -29.6,
-      "y1": -22.7
+      "m1": 0.2,
+      "ytd": -30.1,
+      "y1": -23
      }
     },
     {
      "key": "Telecommunications",
      "label": "Tietoliikenne",
      "values": {
-      "m1": -3.6,
-      "ytd": 25.8,
-      "y1": 31.7
+      "m1": -3.9,
+      "ytd": 24.2,
+      "y1": 29.6
      }
     },
     {
      "key": "Health Care",
      "label": "Terveydenhuolto",
      "values": {
-      "m1": 0.6,
-      "ytd": 35.8,
-      "y1": 40.5
+      "m1": 4.5,
+      "ytd": 41.2,
+      "y1": 46.4
      }
     },
     {
@@ -7424,71 +7431,71 @@
      "label": "Rahoitus",
      "values": {
       "m1": 4.9,
-      "ytd": -0.1,
-      "y1": 3.8
+      "ytd": 0.4,
+      "y1": 4
      }
     },
     {
      "key": "Real Estate",
      "label": "Kiinteistöt",
      "values": {
-      "m1": 5.2,
+      "m1": 4.5,
       "ytd": -27.9,
-      "y1": -29.1
+      "y1": -28.2
      }
     },
     {
      "key": "Consumer Discretionary",
      "label": "Kulutustavarat",
      "values": {
-      "m1": 2.2,
-      "ytd": 5.2,
-      "y1": 6.1
+      "m1": -0.4,
+      "ytd": 4.3,
+      "y1": 5.4
      }
     },
     {
      "key": "Consumer Staples",
      "label": "Päivittäistavarat",
      "values": {
-      "m1": 1.9,
-      "ytd": 25.9,
-      "y1": 31.7
+      "m1": 1.7,
+      "ytd": 27.7,
+      "y1": 34.1
      }
     },
     {
      "key": "Industrials",
      "label": "Teollisuus",
      "values": {
-      "m1": 1.1,
-      "ytd": -4,
-      "y1": 0.5
+      "m1": -0.8,
+      "ytd": -4.4,
+      "y1": -0.3
      }
     },
     {
      "key": "Basic Materials",
      "label": "Perusteollisuus",
      "values": {
-      "m1": -5.5,
-      "ytd": -15.3,
-      "y1": -10.3
+      "m1": -7,
+      "ytd": -15.6,
+      "y1": -10
      }
     },
     {
      "key": "Energy",
      "label": "Energia",
      "values": {
-      "m1": -14,
-      "ytd": 25.6,
-      "y1": 44.3
+      "m1": -13.9,
+      "ytd": 26,
+      "y1": 42.7
      }
     },
     {
      "key": "Utilities",
      "label": "Yleishyödylliset",
      "values": {
-      "m1": -0.8,
-      "ytd": 24.6,
-      "y1": 28.8
+      "m1": 3.8,
+      "ytd": 26.6,
+      "y1": 30.4
      }
     }
    ]
@@ -7497,12 +7504,12 @@
    "id": "companies.all",
    "label": "Helsingin pörssin yhtiöt",
    "unit": "milj. €",
-   "period": "2026-12-01",
+   "period": "2026-12-02",
    "source": {
     "name": "Nasdaq",
     "table": "Nasdaq Helsinki, päälista",
     "url": "https://www.nasdaq.com/european-market-activity/stocks/screener?exchange=HEL",
-    "updated": "2026-12-01T16:30:00Z"
+    "updated": "2026-12-02T16:30:00Z"
    },
    "columns": {
     "mcap": "Markkina-arvo, milj. €",
@@ -7519,13 +7526,13 @@
      "label": "Nordea Bank",
      "group": "Rahoitus",
      "values": {
-      "mcap": 55788.9,
-      "price": 16.395,
-      "d1": 0.3,
-      "w1": 0.24,
-      "m1": 4.66,
-      "ytd": 1.92,
-      "y1": 6.66
+      "mcap": 55839.9,
+      "price": 16.41,
+      "d1": 0.39,
+      "w1": 0.33,
+      "m1": 4.75,
+      "ytd": 2.02,
+      "y1": 6.76
      }
     },
     {
@@ -7533,13 +7540,13 @@
      "label": "Nokia",
      "group": "Tietoliikenne",
      "values": {
-      "mcap": 42297.3,
-      "price": 7.364,
-      "d1": -1.33,
-      "w1": 10.56,
-      "m1": -4.9,
-      "ytd": 32.19,
-      "y1": 39.56
+      "mcap": 42090.6,
+      "price": 7.33,
+      "d1": -1.79,
+      "w1": 10.02,
+      "m1": -5.37,
+      "ytd": 31.55,
+      "y1": 38.87
      }
     },
     {
@@ -7547,13 +7554,13 @@
      "label": "KONE",
      "group": "Teollisuus",
      "values": {
-      "mcap": 27327.2,
-      "price": 60.3,
-      "d1": 0.33,
-      "w1": 4.97,
-      "m1": 9.04,
-      "ytd": -0.42,
-      "y1": 2.83
+      "mcap": 27309.1,
+      "price": 60.26,
+      "d1": 0.26,
+      "w1": 4.9,
+      "m1": 8.96,
+      "ytd": -0.49,
+      "y1": 2.76
      }
     },
     {
@@ -7561,13 +7568,13 @@
      "label": "Sampo",
      "group": "Rahoitus",
      "values": {
-      "mcap": 26809.6,
-      "price": 10.24,
-      "d1": 0.34,
-      "w1": 3.13,
-      "m1": 7.75,
-      "ytd": -0.82,
-      "y1": 0.93
+      "mcap": 26875,
+      "price": 10.27,
+      "d1": 0.63,
+      "w1": 3.38,
+      "m1": 8.01,
+      "ytd": -0.58,
+      "y1": 1.18
      }
     },
     {
@@ -7575,13 +7582,13 @@
      "label": "Fortum",
      "group": "Yleishyödylliset",
      "values": {
-      "mcap": 20717.8,
-      "price": 23.09,
-      "d1": 1.27,
-      "w1": 4.52,
-      "m1": 0.43,
-      "ytd": 27,
-      "y1": 31.26
+      "mcap": 20798.6,
+      "price": 23.18,
+      "d1": 1.66,
+      "w1": 4.93,
+      "m1": 0.82,
+      "ytd": 27.5,
+      "y1": 31.77
      }
     },
     {
@@ -7589,13 +7596,13 @@
      "label": "Neste",
      "group": "Energia",
      "values": {
-      "mcap": 18999.5,
-      "price": 24.7,
-      "d1": 1.31,
-      "w1": 4,
-      "m1": -12.84,
-      "ytd": 27.25,
-      "y1": 46.24
+      "mcap": 18814.9,
+      "price": 24.46,
+      "d1": 0.32,
+      "w1": 2.98,
+      "m1": -13.69,
+      "ytd": 26.01,
+      "y1": 44.81
      }
     },
     {
@@ -7603,13 +7610,13 @@
      "label": "Telia Company",
      "group": "Tietoliikenne",
      "values": {
-      "mcap": 18020.9,
-      "price": 4.583,
-      "d1": 1.01,
-      "w1": 1.98,
-      "m1": 3.24,
-      "ytd": 25.59,
-      "y1": 33.11
+      "mcap": 18048.4,
+      "price": 4.59,
+      "d1": 1.16,
+      "w1": 2.13,
+      "m1": 3.4,
+      "ytd": 25.78,
+      "y1": 33.31
      }
     },
     {
@@ -7617,13 +7624,13 @@
      "label": "Wärtsilä",
      "group": "Teollisuus",
      "values": {
-      "mcap": 15118.5,
-      "price": 25.55,
-      "d1": 0.19,
-      "w1": 6.23,
-      "m1": -0.35,
-      "ytd": -15.95,
-      "y1": -7.82
+      "mcap": 15035.7,
+      "price": 25.41,
+      "d1": -0.35,
+      "w1": 5.65,
+      "m1": -0.89,
+      "ytd": -16.41,
+      "y1": -8.33
      }
     },
     {
@@ -7631,13 +7638,13 @@
      "label": "Orion",
      "group": "Terveydenhuolto",
      "values": {
-      "mcap": 14609.1,
-      "price": 103.6,
-      "d1": 2.37,
-      "w1": 0.97,
-      "m1": 3.6,
-      "ytd": 62.76,
-      "y1": 69
+      "mcap": 14890,
+      "price": 105.7,
+      "d1": 4.44,
+      "w1": 3.02,
+      "m1": 5.7,
+      "ytd": 66.06,
+      "y1": 72.43
      }
     },
     {
@@ -7645,13 +7652,13 @@
      "label": "Metso",
      "group": "Teollisuus",
      "values": {
-      "mcap": 12774.5,
-      "price": 15.42,
-      "d1": -0.7,
-      "w1": 8.36,
-      "m1": -8.1,
-      "ytd": 2.87,
-      "y1": 7.68
+      "mcap": 12600.4,
+      "price": 15.2,
+      "d1": -2.12,
+      "w1": 6.89,
+      "m1": -9.36,
+      "ytd": 1.46,
+      "y1": 6.21
      }
     },
     {
@@ -7659,13 +7666,13 @@
      "label": "UPM-Kymmene",
      "group": "Perusteollisuus",
      "values": {
-      "mcap": 11277.7,
-      "price": 21.37,
-      "d1": 0.37,
-      "w1": -1.29,
-      "m1": -6.02,
-      "ytd": -13.79,
-      "y1": -8.67
+      "mcap": 11188,
+      "price": 21.2,
+      "d1": -0.42,
+      "w1": -2.07,
+      "m1": -6.77,
+      "ytd": -14.48,
+      "y1": -9.4
      }
     },
     {
@@ -7673,13 +7680,13 @@
      "label": "Kesko",
      "group": "Päivittäistavarat",
      "values": {
-      "mcap": 10003,
-      "price": 25.12,
-      "d1": 0.88,
-      "w1": -0.07,
-      "m1": 0.6,
-      "ytd": 34.1,
-      "y1": 41.13
+      "mcap": 10065.8,
+      "price": 25.28,
+      "d1": 1.52,
+      "w1": 0.55,
+      "m1": 1.24,
+      "ytd": 34.95,
+      "y1": 42.03
      }
     },
     {
@@ -7687,13 +7694,13 @@
      "label": "SSAB",
      "group": "Perusteollisuus",
      "values": {
-      "mcap": 8464.7,
-      "price": 8.532,
-      "d1": 0.68,
-      "w1": 11.67,
-      "m1": -0.21,
-      "ytd": 32.4,
-      "y1": 40.93
+      "mcap": 8317.4,
+      "price": 8.37,
+      "d1": -1.22,
+      "w1": 9.55,
+      "m1": -2.1,
+      "ytd": 29.88,
+      "y1": 38.25
      }
     },
     {
@@ -7701,13 +7708,13 @@
      "label": "Stora Enso",
      "group": "Teollisuus",
      "values": {
-      "mcap": 7237.8,
-      "price": 9.162,
-      "d1": -0.23,
-      "w1": 1.34,
-      "m1": -3.94,
-      "ytd": -14.43,
-      "y1": -8.53
+      "mcap": 7165.1,
+      "price": 9.07,
+      "d1": -1.24,
+      "w1": 0.35,
+      "m1": -4.88,
+      "ytd": -15.27,
+      "y1": -9.43
      }
     },
     {
@@ -7715,13 +7722,13 @@
      "label": "Konecranes",
      "group": "Teollisuus",
      "values": {
-      "mcap": 6792.5,
-      "price": 28.58,
-      "d1": -0.27,
-      "w1": 7.2,
-      "m1": 4.76,
-      "ytd": -8.69,
-      "y1": -3.33
+      "mcap": 6764,
+      "price": 28.46,
+      "d1": -0.69,
+      "w1": 6.75,
+      "m1": 4.32,
+      "ytd": -9.07,
+      "y1": -3.74
      }
     },
     {
@@ -7729,13 +7736,13 @@
      "label": "Elisa",
      "group": "Tietoliikenne",
      "values": {
-      "mcap": 5495.3,
-      "price": 32.84,
-      "d1": 1.98,
-      "w1": 2.49,
-      "m1": -2.08,
-      "ytd": -12.98,
-      "y1": -12.56
+      "mcap": 5525.4,
+      "price": 33.02,
+      "d1": 2.54,
+      "w1": 3.05,
+      "m1": -1.55,
+      "ytd": -12.5,
+      "y1": -12.08
      }
     },
     {
@@ -7757,13 +7764,13 @@
      "label": "Mandatum",
      "group": "Rahoitus",
      "values": {
-      "mcap": 2981.5,
-      "price": 5.925,
-      "d1": -1.08,
-      "w1": 2.15,
-      "m1": 0,
-      "ytd": -13.93,
-      "y1": -8.16
+      "mcap": 2989.1,
+      "price": 5.94,
+      "d1": -0.83,
+      "w1": 2.41,
+      "m1": 0.25,
+      "ytd": -13.71,
+      "y1": -7.93
      }
     },
     {
@@ -7771,13 +7778,13 @@
      "label": "Huhtamäki",
      "group": "Teollisuus",
      "values": {
-      "mcap": 2885.8,
-      "price": 26.78,
-      "d1": 0.29,
-      "w1": 1.74,
-      "m1": 4.52,
-      "ytd": -9.95,
-      "y1": -9.46
+      "mcap": 2860,
+      "price": 26.54,
+      "d1": -0.59,
+      "w1": 0.83,
+      "m1": 3.59,
+      "ytd": -10.75,
+      "y1": -10.27
      }
     },
     {
@@ -7785,13 +7792,13 @@
      "label": "Hiab",
      "group": "Teollisuus",
      "values": {
-      "mcap": 2591.4,
-      "price": 46.96,
-      "d1": 0.25,
-      "w1": 7.31,
-      "m1": 2.13,
-      "ytd": -5.16,
-      "y1": -5.2
+      "mcap": 2596.9,
+      "price": 47.06,
+      "d1": 0.46,
+      "w1": 7.54,
+      "m1": 2.34,
+      "ytd": -4.96,
+      "y1": -5
      }
     },
     {
@@ -7809,15 +7816,29 @@
      }
     },
     {
+     "key": "IQMX",
+     "label": "IQM Quantum Computers",
+     "group": "Teknologia",
+     "values": {
+      "mcap": 2097.9,
+      "price": 7.97,
+      "d1": -4.32,
+      "w1": 36.82,
+      "m1": 2.77,
+      "ytd": null,
+      "y1": null
+     }
+    },
+    {
      "key": "SENSO",
      "label": "Sensofusion",
      "group": "Teollisuus",
      "values": {
-      "mcap": 2106.3,
-      "price": 21.6,
-      "d1": 2.85,
-      "w1": 19.07,
-      "m1": 11.34,
+      "mcap": 2073.1,
+      "price": 21.26,
+      "d1": 1.23,
+      "w1": 17.19,
+      "m1": 9.58,
       "ytd": null,
       "y1": null
      }
@@ -7827,13 +7848,13 @@
      "label": "Vaisala",
      "group": "Teollisuus",
      "values": {
-      "mcap": 2058.4,
-      "price": 61.2,
-      "d1": -0.81,
-      "w1": 2.68,
-      "m1": -5.11,
-      "ytd": 38.93,
-      "y1": 41.83
+      "mcap": 2061.8,
+      "price": 61.3,
+      "d1": -0.64,
+      "w1": 2.85,
+      "m1": -4.96,
+      "ytd": 39.16,
+      "y1": 42.06
      }
     },
     {
@@ -7841,41 +7862,13 @@
      "label": "Tieto",
      "group": "Teknologia",
      "values": {
-      "mcap": 2020.7,
-      "price": 18.53,
-      "d1": 0.21,
-      "w1": 0.87,
-      "m1": -1.43,
-      "ytd": 1.25,
-      "y1": 0.54
-     }
-    },
-    {
-     "key": "IQMX",
-     "label": "IQM Quantum Computers",
-     "group": "Teknologia",
-     "values": {
-      "mcap": 2018.9,
-      "price": 7.67,
-      "d1": -7.92,
-      "w1": 31.67,
-      "m1": -1.09,
-      "ytd": null,
-      "y1": null
-     }
-    },
-    {
-     "key": "KALMAR",
-     "label": "Kalmar",
-     "group": "Teollisuus",
-     "values": {
-      "mcap": 1965.1,
-      "price": 35.86,
-      "d1": 0.73,
-      "w1": 3.58,
-      "m1": -1.04,
-      "ytd": -11.54,
-      "y1": -5.58
+      "mcap": 2056.7,
+      "price": 18.86,
+      "d1": 2,
+      "w1": 2.66,
+      "m1": 0.31,
+      "ytd": 3.06,
+      "y1": 2.33
      }
     },
     {
@@ -7883,13 +7876,27 @@
      "label": "Lumo Kodit",
      "group": "Kiinteistöt",
      "values": {
-      "mcap": 1955.6,
-      "price": 7.385,
-      "d1": -0.2,
-      "w1": 4.08,
-      "m1": 5.42,
-      "ytd": -27.81,
-      "y1": -29.26
+      "mcap": 1960.9,
+      "price": 7.405,
+      "d1": 0.06,
+      "w1": 4.36,
+      "m1": 5.71,
+      "ytd": -27.61,
+      "y1": -29.07
+     }
+    },
+    {
+     "key": "KALMAR",
+     "label": "Kalmar",
+     "group": "Teollisuus",
+     "values": {
+      "mcap": 1944.2,
+      "price": 35.48,
+      "d1": -0.33,
+      "w1": 2.48,
+      "m1": -2.09,
+      "ytd": -12.48,
+      "y1": -6.58
      }
     },
     {
@@ -7911,13 +7918,13 @@
      "label": "Outokumpu",
      "group": "Perusteollisuus",
      "values": {
-      "mcap": 1624.3,
-      "price": 3.434,
-      "d1": -0.34,
-      "w1": 7.04,
-      "m1": -23.21,
-      "ytd": -23.34,
-      "y1": -14.49
+      "mcap": 1597.9,
+      "price": 3.378,
+      "d1": -1.97,
+      "w1": 5.29,
+      "m1": -24.46,
+      "ytd": -24.59,
+      "y1": -15.88
      }
     },
     {
@@ -7925,13 +7932,13 @@
      "label": "Sanoma",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 1452.5,
-      "price": 8.88,
-      "d1": 0.79,
-      "w1": -0.22,
-      "m1": 0.79,
-      "ytd": -6.52,
-      "y1": -10.93
+      "mcap": 1447.6,
+      "price": 8.85,
+      "d1": 0.45,
+      "w1": -0.56,
+      "m1": 0.45,
+      "ytd": -6.84,
+      "y1": -11.23
      }
     },
     {
@@ -7939,13 +7946,13 @@
      "label": "Puuilo",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 1425.9,
-      "price": 16.82,
-      "d1": -5.29,
-      "w1": -8.28,
-      "m1": -10.24,
-      "ytd": 32.64,
-      "y1": 14.57
+      "mcap": 1422.6,
+      "price": 16.78,
+      "d1": -5.51,
+      "w1": -8.5,
+      "m1": -10.45,
+      "ytd": 32.33,
+      "y1": 14.3
      }
     },
     {
@@ -7953,13 +7960,13 @@
      "label": "Bittium",
      "group": "Teollisuus",
      "values": {
-      "mcap": 1326.3,
-      "price": 37.15,
-      "d1": -1.45,
-      "w1": 17.93,
-      "m1": -3.75,
-      "ytd": 24.04,
-      "y1": 94.91
+      "mcap": 1356.7,
+      "price": 38,
+      "d1": 0.79,
+      "w1": 20.63,
+      "m1": -1.55,
+      "ytd": 26.87,
+      "y1": 99.37
      }
     },
     {
@@ -7967,13 +7974,13 @@
      "label": "Alma Media",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 1108.1,
-      "price": 13.45,
-      "d1": -1.82,
-      "w1": 1.12,
-      "m1": -1.82,
-      "ytd": -6.27,
-      "y1": 5.07
+      "mcap": 1112.2,
+      "price": 13.5,
+      "d1": -1.45,
+      "w1": 1.5,
+      "m1": -1.45,
+      "ytd": -5.92,
+      "y1": 5.46
      }
     },
     {
@@ -7981,13 +7988,13 @@
      "label": "Finnair",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 1104.3,
-      "price": 5.39,
-      "d1": 1.03,
-      "w1": -0.82,
-      "m1": 32.17,
-      "ytd": 71.54,
-      "y1": 82.83
+      "mcap": 1105.3,
+      "price": 5.395,
+      "d1": 1.12,
+      "w1": -0.73,
+      "m1": 32.29,
+      "ytd": 71.7,
+      "y1": 83
      }
     },
     {
@@ -7995,13 +8002,13 @@
      "label": "Fiskars",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 1072.4,
-      "price": 13.24,
-      "d1": 0.91,
-      "w1": 1.06,
-      "m1": 0.76,
-      "ytd": 4.41,
-      "y1": 3.11
+      "mcap": 1077.3,
+      "price": 13.3,
+      "d1": 1.37,
+      "w1": 1.52,
+      "m1": 1.21,
+      "ytd": 4.88,
+      "y1": 3.58
      }
     },
     {
@@ -8009,13 +8016,13 @@
      "label": "Metsä Board",
      "group": "Perusteollisuus",
      "values": {
-      "mcap": 1019,
-      "price": 2.808,
-      "d1": 0.57,
-      "w1": 2.03,
-      "m1": -3.57,
-      "ytd": -9.76,
-      "y1": -5.07
+      "mcap": 1008.4,
+      "price": 2.772,
+      "d1": -0.71,
+      "w1": 0.72,
+      "m1": -4.8,
+      "ytd": -10.92,
+      "y1": -6.28
      }
     },
     {
@@ -8023,10 +8030,10 @@
      "label": "Kesko Uudet 2026",
      "group": "Päivittäistavarat",
      "values": {
-      "mcap": 908.9,
-      "price": 25.1,
-      "d1": 1,
-      "w1": 0.4,
+      "mcap": 927.1,
+      "price": 25.6,
+      "d1": 3.01,
+      "w1": 2.4,
       "m1": null,
       "ytd": null,
       "y1": null
@@ -8037,13 +8044,13 @@
      "label": "Aktia Pankki",
      "group": "Rahoitus",
      "values": {
-      "mcap": 877,
-      "price": 11.9,
-      "d1": 0,
-      "w1": 0,
-      "m1": 6.82,
-      "ytd": -4.03,
-      "y1": 7.2
+      "mcap": 878.5,
+      "price": 11.92,
+      "d1": 0.16,
+      "w1": 0.16,
+      "m1": 7,
+      "ytd": -3.87,
+      "y1": 7.38
      }
     },
     {
@@ -8051,13 +8058,13 @@
      "label": "GRK Infra",
      "group": "Teollisuus",
      "values": {
-      "mcap": 839.4,
-      "price": 19.66,
-      "d1": -0.5,
-      "w1": 5.47,
-      "m1": 0.71,
-      "ytd": 37.09,
-      "y1": 47.24
+      "mcap": 841.9,
+      "price": 19.72,
+      "d1": -0.2,
+      "w1": 5.79,
+      "m1": 1.02,
+      "ytd": 37.51,
+      "y1": 47.69
      }
     },
     {
@@ -8065,13 +8072,13 @@
      "label": "Scanfil",
      "group": "Teollisuus",
      "values": {
-      "mcap": 823.9,
-      "price": 12.52,
-      "d1": -2.18,
-      "w1": 6.1,
-      "m1": 4.33,
-      "ytd": 25.45,
-      "y1": 22.74
+      "mcap": 834.4,
+      "price": 12.68,
+      "d1": -0.93,
+      "w1": 7.45,
+      "m1": 5.66,
+      "ytd": 27.05,
+      "y1": 24.31
      }
     },
     {
@@ -8079,13 +8086,13 @@
      "label": "YIT",
      "group": "Teollisuus",
      "values": {
-      "mcap": 815.7,
-      "price": 3.515,
-      "d1": 0.14,
-      "w1": 3.68,
-      "m1": -8.81,
-      "ytd": 12.58,
-      "y1": 12.15
+      "mcap": 814.5,
+      "price": 3.51,
+      "d1": 0,
+      "w1": 3.53,
+      "m1": -8.94,
+      "ytd": 12.42,
+      "y1": 11.99
      }
     },
     {
@@ -8093,13 +8100,13 @@
      "label": "Qt Group",
      "group": "Teknologia",
      "values": {
-      "mcap": 747.3,
-      "price": 29.34,
-      "d1": 1.73,
-      "w1": 0.34,
-      "m1": -13.14,
-      "ytd": -10.92,
-      "y1": -8.93
+      "mcap": 744.2,
+      "price": 29.22,
+      "d1": 1.31,
+      "w1": -0.06,
+      "m1": -13.49,
+      "ytd": -11.29,
+      "y1": -9.31
      }
     },
     {
@@ -8107,13 +8114,13 @@
      "label": "Terveystalo",
      "group": "Terveydenhuolto",
      "values": {
-      "mcap": 735.5,
-      "price": 5.78,
-      "d1": -0.34,
-      "w1": -2.85,
-      "m1": -4.13,
-      "ytd": -40.79,
-      "y1": -38.27
+      "mcap": 729.2,
+      "price": 5.74,
+      "d1": -1.03,
+      "w1": -3.69,
+      "m1": -4.96,
+      "ytd": -41.3,
+      "y1": -38.8
      }
     },
     {
@@ -8135,13 +8142,13 @@
      "label": "Ålandsbanken",
      "group": "Rahoitus",
      "values": {
-      "mcap": 654.5,
-      "price": 40.9,
-      "d1": 0,
-      "w1": -0.72,
-      "m1": 0.98,
-      "ytd": -9.31,
-      "y1": -5.1
+      "mcap": 656.3,
+      "price": 41.1,
+      "d1": 0.48,
+      "w1": -0.24,
+      "m1": 1.48,
+      "ytd": -8.86,
+      "y1": -4.64
      }
     },
     {
@@ -8149,12 +8156,12 @@
      "label": "Framery Group",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 634.9,
-      "price": 8.032,
-      "d1": -1.32,
-      "w1": 10.28,
-      "m1": 31.07,
-      "ytd": -3.8,
+      "mcap": 634.1,
+      "price": 8.021,
+      "d1": -1.46,
+      "w1": 10.13,
+      "m1": 30.89,
+      "ytd": -3.94,
       "y1": null
      }
     },
@@ -8163,13 +8170,13 @@
      "label": "Oma Säästöpankki",
      "group": "Rahoitus",
      "values": {
-      "mcap": 575.1,
-      "price": 17.24,
-      "d1": 0.11,
-      "w1": 0,
-      "m1": 0.23,
-      "ytd": 41.31,
-      "y1": 62.03
+      "mcap": 574.4,
+      "price": 17.22,
+      "d1": 0,
+      "w1": -0.11,
+      "m1": 0.11,
+      "ytd": 41.14,
+      "y1": 61.84
      }
     },
     {
@@ -8177,13 +8184,13 @@
      "label": "Citycon",
      "group": "Kiinteistöt",
      "values": {
-      "mcap": 558,
-      "price": 3.04,
-      "d1": 0.33,
-      "w1": 0.16,
-      "m1": 1.33,
-      "ytd": -23.73,
-      "y1": -23.77
+      "mcap": 559,
+      "price": 3.045,
+      "d1": 0.49,
+      "w1": 0.32,
+      "m1": 1.5,
+      "ytd": -23.6,
+      "y1": -23.64
      }
     },
     {
@@ -8201,31 +8208,31 @@
      }
     },
     {
-     "key": "POSTI",
-     "label": "Posti Group",
-     "group": "Teollisuus",
-     "values": {
-      "mcap": 509.5,
-      "price": 12.58,
-      "d1": -0.47,
-      "w1": -1.25,
-      "m1": 2.44,
-      "ytd": 47.06,
-      "y1": 50.78
-     }
-    },
-    {
      "key": "MUSTI",
      "label": "Musti Group",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 504.7,
-      "price": 15.05,
-      "d1": -4.14,
-      "w1": 3.43,
-      "m1": 2.38,
-      "ytd": -15.54,
-      "y1": -18.02
+      "mcap": 514.8,
+      "price": 15.35,
+      "d1": -2.22,
+      "w1": 5.49,
+      "m1": 4.42,
+      "ytd": -13.86,
+      "y1": -16.39
+     }
+    },
+    {
+     "key": "POSTI",
+     "label": "Posti Group",
+     "group": "Teollisuus",
+     "values": {
+      "mcap": 511.1,
+      "price": 12.62,
+      "d1": -0.15,
+      "w1": -0.94,
+      "m1": 2.76,
+      "ytd": 47.53,
+      "y1": 51.26
      }
     },
     {
@@ -8247,13 +8254,13 @@
      "label": "AS Tallink Grupp FDR",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 449.1,
-      "price": 0.604,
-      "d1": -1.3,
-      "w1": -0.33,
-      "m1": -7.36,
-      "ytd": 3.42,
-      "y1": 5.59
+      "mcap": 450.6,
+      "price": 0.606,
+      "d1": -0.98,
+      "w1": 0,
+      "m1": -7.05,
+      "ytd": 3.76,
+      "y1": 5.94
      }
     },
     {
@@ -8275,13 +8282,13 @@
      "label": "Revenio Group",
      "group": "Terveydenhuolto",
      "values": {
-      "mcap": 406.7,
-      "price": 9.66,
-      "d1": -1.02,
-      "w1": 5.92,
-      "m1": -6.93,
-      "ytd": -48.5,
-      "y1": -48.5
+      "mcap": 408.3,
+      "price": 9.7,
+      "d1": -0.61,
+      "w1": 6.35,
+      "m1": -6.55,
+      "ytd": -48.29,
+      "y1": -48.29
      }
     },
     {
@@ -8289,13 +8296,13 @@
      "label": "Enento Group",
      "group": "Rahoitus",
      "values": {
-      "mcap": 381.8,
-      "price": 16.12,
-      "d1": 1.63,
-      "w1": -1.1,
-      "m1": 2.02,
-      "ytd": 1.63,
-      "y1": 11.17
+      "mcap": 384.2,
+      "price": 16.22,
+      "d1": 2.26,
+      "w1": -0.49,
+      "m1": 2.65,
+      "ytd": 2.26,
+      "y1": 11.86
      }
     },
     {
@@ -8317,13 +8324,13 @@
      "label": "Tokmanni Group",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 366.2,
-      "price": 6.22,
-      "d1": 0.32,
-      "w1": 2.05,
-      "m1": -5.47,
-      "ytd": -19.53,
-      "y1": -17.94
+      "mcap": 361.7,
+      "price": 6.145,
+      "d1": -0.88,
+      "w1": 0.82,
+      "m1": -6.61,
+      "ytd": -20.5,
+      "y1": -18.93
      }
     },
     {
@@ -8331,13 +8338,13 @@
      "label": "Anora Group",
      "group": "Päivittäistavarat",
      "values": {
-      "mcap": 342.5,
-      "price": 5.07,
-      "d1": 1.6,
-      "w1": 6.28,
-      "m1": 21.14,
-      "ytd": 31.51,
-      "y1": 37.77
+      "mcap": 340.5,
+      "price": 5.04,
+      "d1": 1,
+      "w1": 5.66,
+      "m1": 20.43,
+      "ytd": 30.73,
+      "y1": 36.95
      }
     },
     {
@@ -8345,13 +8352,13 @@
      "label": "Viking Line",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 333.5,
-      "price": 19.3,
-      "d1": 0,
-      "w1": 1.04,
-      "m1": 1.31,
-      "ytd": -9.81,
-      "y1": -8.09
+      "mcap": 330.9,
+      "price": 19.15,
+      "d1": -0.77,
+      "w1": 0.26,
+      "m1": 0.52,
+      "ytd": -10.51,
+      "y1": -8.8
      }
     },
     {
@@ -8359,13 +8366,13 @@
      "label": "eQ",
      "group": "Rahoitus",
      "values": {
-      "mcap": 323.8,
-      "price": 7.82,
-      "d1": 1.03,
-      "w1": 1.82,
-      "m1": -1.01,
-      "ytd": -29.23,
-      "y1": -29.23
+      "mcap": 323,
+      "price": 7.8,
+      "d1": 0.77,
+      "w1": 1.56,
+      "m1": -1.26,
+      "ytd": -29.41,
+      "y1": -29.41
      }
     },
     {
@@ -8373,13 +8380,13 @@
      "label": "Atria",
      "group": "Päivittäistavarat",
      "values": {
-      "mcap": 315.1,
-      "price": 16.44,
-      "d1": 1.35,
-      "w1": 4.58,
-      "m1": 5.11,
-      "ytd": 7.45,
-      "y1": 16.18
+      "mcap": 312.4,
+      "price": 16.3,
+      "d1": 0.49,
+      "w1": 3.68,
+      "m1": 4.21,
+      "ytd": 6.53,
+      "y1": 15.19
      }
     },
     {
@@ -8387,11 +8394,11 @@
      "label": "Auroora Group",
      "group": "Teollisuus",
      "values": {
-      "mcap": 295.9,
-      "price": 9.88,
-      "d1": -1.19,
-      "w1": 0.4,
-      "m1": 3.02,
+      "mcap": 299.2,
+      "price": 9.99,
+      "d1": -0.09,
+      "w1": 1.52,
+      "m1": 4.17,
       "ytd": null,
       "y1": null
      }
@@ -8401,13 +8408,13 @@
      "label": "Endomines Finland",
      "group": "Perusteollisuus",
      "values": {
-      "mcap": 295.1,
-      "price": 7.68,
-      "d1": 2.4,
-      "w1": 12.28,
-      "m1": 0.39,
-      "ytd": -17.77,
-      "y1": -8.84
+      "mcap": 293.5,
+      "price": 7.64,
+      "d1": 1.86,
+      "w1": 11.69,
+      "m1": -0.13,
+      "ytd": -18.2,
+      "y1": -9.31
      }
     },
     {
@@ -8415,13 +8422,13 @@
      "label": "Raisio Oyj Vaihto-osake",
      "group": "Päivittäistavarat",
      "values": {
-      "mcap": 281.9,
-      "price": 2.18,
-      "d1": 0.92,
-      "w1": 0,
-      "m1": -3.11,
-      "ytd": -17.26,
-      "y1": -16.63
+      "mcap": 283.8,
+      "price": 2.195,
+      "d1": 1.62,
+      "w1": 0.68,
+      "m1": -2.44,
+      "ytd": -16.69,
+      "y1": -16.06
      }
     },
     {
@@ -8429,13 +8436,13 @@
      "label": "Kempower",
      "group": "Teollisuus",
      "values": {
-      "mcap": 278.5,
-      "price": 5.015,
-      "d1": -2.43,
-      "w1": -4.92,
-      "m1": -37.74,
-      "ytd": -67.15,
-      "y1": -64.93
+      "mcap": 277.2,
+      "price": 4.99,
+      "d1": -2.91,
+      "w1": -5.4,
+      "m1": -38.05,
+      "ytd": -67.32,
+      "y1": -65.1
      }
     },
     {
@@ -8443,13 +8450,13 @@
      "label": "Incap",
      "group": "Teollisuus",
      "values": {
-      "mcap": 276.2,
-      "price": 9.49,
-      "d1": -1.65,
-      "w1": 3.26,
-      "m1": 3.48,
-      "ytd": -3.36,
-      "y1": 4.86
+      "mcap": 275.9,
+      "price": 9.48,
+      "d1": -1.76,
+      "w1": 3.15,
+      "m1": 3.38,
+      "ytd": -3.46,
+      "y1": 4.75
      }
     },
     {
@@ -8457,13 +8464,13 @@
      "label": "CapMan",
      "group": "Rahoitus",
      "values": {
-      "mcap": 273.6,
-      "price": 1.544,
-      "d1": 1.98,
-      "w1": 4.6,
-      "m1": -10.44,
-      "ytd": -19.75,
-      "y1": -16.35
+      "mcap": 274,
+      "price": 1.546,
+      "d1": 2.11,
+      "w1": 4.74,
+      "m1": -10.32,
+      "ytd": -19.64,
+      "y1": -16.25
      }
     },
     {
@@ -8471,10 +8478,10 @@
      "label": "WISA Group",
      "group": "Teollisuus",
      "values": {
-      "mcap": 273.4,
-      "price": 0.5185,
-      "d1": 0.67,
-      "w1": 3.59,
+      "mcap": 270.3,
+      "price": 0.5125,
+      "d1": -0.48,
+      "w1": 2.39,
       "m1": null,
       "ytd": null,
       "y1": null
@@ -8485,13 +8492,13 @@
      "label": "Evli",
      "group": "Rahoitus",
      "values": {
-      "mcap": 269.1,
-      "price": 22.2,
-      "d1": 0,
-      "w1": 2.3,
-      "m1": -0.89,
-      "ytd": -1.76,
-      "y1": -0.44
+      "mcap": 266.7,
+      "price": 22,
+      "d1": -0.9,
+      "w1": 1.38,
+      "m1": -1.78,
+      "ytd": -2.65,
+      "y1": -1.34
      }
     },
     {
@@ -8499,13 +8506,13 @@
      "label": "Kreate Group",
      "group": "Teollisuus",
      "values": {
-      "mcap": 263.3,
-      "price": 29.3,
-      "d1": 1.38,
-      "w1": 16.26,
-      "m1": 5.39,
-      "ytd": 133.46,
-      "y1": 135.34
+      "mcap": 257.9,
+      "price": 28.7,
+      "d1": -0.69,
+      "w1": 13.88,
+      "m1": 3.23,
+      "ytd": 128.68,
+      "y1": 130.52
      }
     },
     {
@@ -8513,13 +8520,13 @@
      "label": "F-Secure",
      "group": "Teknologia",
      "values": {
-      "mcap": 254.4,
-      "price": 1.456,
-      "d1": 0.55,
-      "w1": 4.29,
-      "m1": 3.55,
-      "ytd": -24.71,
-      "y1": -17.74
+      "mcap": 256.2,
+      "price": 1.466,
+      "d1": 1.24,
+      "w1": 5.01,
+      "m1": 4.26,
+      "ytd": -24.19,
+      "y1": -17.17
      }
     },
     {
@@ -8527,11 +8534,11 @@
      "label": "Lassila & Tikanoja",
      "group": "Yleishyödylliset",
      "values": {
-      "mcap": 244.9,
-      "price": 6.41,
-      "d1": 0.94,
-      "w1": 0.31,
-      "m1": 2.07,
+      "mcap": 244.2,
+      "price": 6.39,
+      "d1": 0.62,
+      "w1": 0,
+      "m1": 1.75,
       "ytd": null,
       "y1": null
      }
@@ -8555,13 +8562,13 @@
      "label": "Remedy Entertainment",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 217.2,
-      "price": 15.92,
-      "d1": -1.84,
-      "w1": 5.85,
-      "m1": -5.68,
-      "ytd": 4.73,
-      "y1": 18.62
+      "mcap": 219.6,
+      "price": 16.1,
+      "d1": -0.73,
+      "w1": 7.04,
+      "m1": -4.62,
+      "ytd": 5.92,
+      "y1": 19.97
      }
     },
     {
@@ -8569,13 +8576,13 @@
      "label": "Relais Group",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 215,
-      "price": 11.5,
-      "d1": 3.13,
-      "w1": 2.22,
-      "m1": -2.12,
-      "ytd": -31.13,
-      "y1": -29.87
+      "mcap": 216.9,
+      "price": 11.6,
+      "d1": 4.03,
+      "w1": 3.11,
+      "m1": -1.27,
+      "ytd": -30.53,
+      "y1": -29.26
      }
     },
     {
@@ -8583,13 +8590,13 @@
      "label": "Taaleri",
      "group": "Rahoitus",
      "values": {
-      "mcap": 201.6,
-      "price": 7.15,
-      "d1": 1.41,
-      "w1": 0.56,
-      "m1": 0,
-      "ytd": -8.45,
-      "y1": -2.05
+      "mcap": 201.3,
+      "price": 7.14,
+      "d1": 1.27,
+      "w1": 0.42,
+      "m1": -0.13,
+      "ytd": -8.57,
+      "y1": -2.19
      }
     },
     {
@@ -8597,13 +8604,13 @@
      "label": "Gofore",
      "group": "Teknologia",
      "values": {
-      "mcap": 198.2,
-      "price": 12.16,
-      "d1": -0.81,
-      "w1": 5.37,
-      "m1": -0.97,
-      "ytd": -9.79,
-      "y1": -3.33
+      "mcap": 199.2,
+      "price": 12.22,
+      "d1": -0.32,
+      "w1": 5.89,
+      "m1": -0.48,
+      "ytd": -9.34,
+      "y1": -2.86
      }
     },
     {
@@ -8611,13 +8618,13 @@
      "label": "Aspo",
      "group": "Teollisuus",
      "values": {
-      "mcap": 197.3,
-      "price": 6.28,
-      "d1": 0.31,
-      "w1": 2.61,
-      "m1": -5.98,
-      "ytd": -3.68,
-      "y1": -5.7
+      "mcap": 196.1,
+      "price": 6.24,
+      "d1": -0.31,
+      "w1": 1.96,
+      "m1": -6.58,
+      "ytd": -4.29,
+      "y1": -6.3
      }
     },
     {
@@ -8625,13 +8632,13 @@
      "label": "Pihlajalinna",
      "group": "Terveydenhuolto",
      "values": {
-      "mcap": 188.9,
-      "price": 8.35,
-      "d1": 0,
-      "w1": 0.6,
-      "m1": -0.94,
-      "ytd": -42.8,
-      "y1": -40.78
+      "mcap": 190,
+      "price": 8.4,
+      "d1": 0.59,
+      "w1": 1.2,
+      "m1": -0.35,
+      "ytd": -42.46,
+      "y1": -40.42
      }
     },
     {
@@ -8655,7 +8662,7 @@
      "values": {
       "mcap": 167.2,
       "price": 6.94,
-      "d1": null,
+      "d1": 0,
       "w1": 3.58,
       "m1": -8.2,
       "ytd": -23.73,
@@ -8667,11 +8674,11 @@
      "label": "Reaktor Group",
      "group": "Teknologia",
      "values": {
-      "mcap": 166.5,
-      "price": 6.54,
-      "d1": 1.23,
-      "w1": -0.9,
-      "m1": -6.16,
+      "mcap": 164.5,
+      "price": 6.46,
+      "d1": 0,
+      "w1": -2.12,
+      "m1": -7.31,
       "ytd": null,
       "y1": null
      }
@@ -8681,13 +8688,13 @@
      "label": "HKFoods",
      "group": "Päivittäistavarat",
      "values": {
-      "mcap": 161.3,
-      "price": 1.894,
-      "d1": -1.14,
-      "w1": -0.83,
-      "m1": 17.05,
-      "ytd": 27.97,
-      "y1": 24.19
+      "mcap": 164,
+      "price": 1.926,
+      "d1": 0.52,
+      "w1": 0.83,
+      "m1": 19.03,
+      "ytd": 30.13,
+      "y1": 26.29
      }
     },
     {
@@ -8695,11 +8702,11 @@
      "label": "Savox Communications",
      "group": "Tietoliikenne",
      "values": {
-      "mcap": 157.1,
-      "price": 8.87,
-      "d1": 3.01,
-      "w1": 6.86,
-      "m1": 1.95,
+      "mcap": 156.7,
+      "price": 8.85,
+      "d1": 2.78,
+      "w1": 6.62,
+      "m1": 1.72,
       "ytd": null,
       "y1": null
      }
@@ -8709,13 +8716,13 @@
      "label": "Verkkokauppa.com",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 154.2,
-      "price": 3.4,
-      "d1": -1.3,
-      "w1": 4.29,
-      "m1": -6.59,
-      "ytd": -13.7,
-      "y1": -7.85
+      "mcap": 155.8,
+      "price": 3.435,
+      "d1": -0.29,
+      "w1": 5.36,
+      "m1": -5.63,
+      "ytd": -12.81,
+      "y1": -6.91
      }
     },
     {
@@ -8723,27 +8730,13 @@
      "label": "NoHo Partners",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 152.4,
-      "price": 7.24,
-      "d1": 1.25,
-      "w1": 1.25,
-      "m1": -0.82,
-      "ytd": -11.92,
-      "y1": -7.41
-     }
-    },
-    {
-     "key": "TEM1V",
-     "label": "Tecnotree",
-     "group": "Teknologia",
-     "values": {
-      "mcap": 136.9,
-      "price": 5.88,
-      "d1": 0.51,
-      "w1": -2.8,
-      "m1": -2.8,
-      "ytd": 36.42,
-      "y1": 27.82
+      "mcap": 151.5,
+      "price": 7.2,
+      "d1": 0.69,
+      "w1": 0.69,
+      "m1": -1.36,
+      "ytd": -12.4,
+      "y1": -7.92
      }
     },
     {
@@ -8751,13 +8744,27 @@
      "label": "Digia",
      "group": "Teknologia",
      "values": {
-      "mcap": 136.8,
-      "price": 5.1,
-      "d1": -0.39,
-      "w1": 5.37,
-      "m1": 2,
-      "ytd": -23.19,
-      "y1": -15.56
+      "mcap": 135.2,
+      "price": 5.04,
+      "d1": -1.56,
+      "w1": 4.13,
+      "m1": 0.8,
+      "ytd": -24.09,
+      "y1": -16.55
+     }
+    },
+    {
+     "key": "TEM1V",
+     "label": "Tecnotree",
+     "group": "Teknologia",
+     "values": {
+      "mcap": 134.1,
+      "price": 5.76,
+      "d1": -1.53,
+      "w1": -4.79,
+      "m1": -4.79,
+      "ytd": 33.64,
+      "y1": 25.21
      }
     },
     {
@@ -8765,13 +8772,13 @@
      "label": "Oriola",
      "group": "Terveydenhuolto",
      "values": {
-      "mcap": 127.7,
-      "price": 0.689,
-      "d1": -0.14,
-      "w1": -0.86,
-      "m1": -11.66,
-      "ytd": -40.08,
-      "y1": -37.81
+      "mcap": 126.9,
+      "price": 0.685,
+      "d1": -0.72,
+      "w1": -1.43,
+      "m1": -12.17,
+      "ytd": -40.43,
+      "y1": -38.17
      }
     },
     {
@@ -8779,13 +8786,13 @@
      "label": "SSH Communications Security",
      "group": "Teknologia",
      "values": {
-      "mcap": 121.2,
-      "price": 2.22,
-      "d1": 1.83,
-      "w1": 26.13,
-      "m1": 16.84,
-      "ytd": -29.52,
-      "y1": -19.85
+      "mcap": 122.9,
+      "price": 2.25,
+      "d1": 3.21,
+      "w1": 27.84,
+      "m1": 18.42,
+      "ytd": -28.57,
+      "y1": -18.77
      }
     },
     {
@@ -8793,13 +8800,13 @@
      "label": "SRV Yhtiöt",
      "group": "Teollisuus",
      "values": {
-      "mcap": 118.5,
-      "price": 6.98,
-      "d1": 2.34,
-      "w1": -1.69,
-      "m1": -10.05,
-      "ytd": 63.08,
-      "y1": 53.07
+      "mcap": 117.9,
+      "price": 6.94,
+      "d1": 1.75,
+      "w1": -2.25,
+      "m1": -10.56,
+      "ytd": 62.14,
+      "y1": 52.19
      }
     },
     {
@@ -8807,13 +8814,13 @@
      "label": "Exel Composites",
      "group": "Teollisuus",
      "values": {
-      "mcap": 111.4,
-      "price": 15.65,
-      "d1": -1.26,
-      "w1": 11.38,
-      "m1": 0.96,
-      "ytd": 131.33,
-      "y1": 164.13
+      "mcap": 109.6,
+      "price": 15.4,
+      "d1": -2.83,
+      "w1": 9.6,
+      "m1": -0.64,
+      "ytd": 127.64,
+      "y1": 159.91
      }
     },
     {
@@ -8821,13 +8828,13 @@
      "label": "Ilkka",
      "group": "Teknologia",
      "values": {
-      "mcap": 101.8,
-      "price": 3.79,
-      "d1": 0,
-      "w1": 6.16,
-      "m1": 3.83,
-      "ytd": -1.3,
-      "y1": 2.98
+      "mcap": 101,
+      "price": 3.76,
+      "d1": -0.79,
+      "w1": 5.32,
+      "m1": 3.01,
+      "ytd": -2.08,
+      "y1": 2.17
      }
     },
     {
@@ -8835,13 +8842,13 @@
      "label": "Keskisuomalainen",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 99.5,
-      "price": 9.08,
-      "d1": 3.41,
-      "w1": 6.82,
-      "m1": -0.87,
-      "ytd": 5.58,
-      "y1": 10.46
+      "mcap": 97.5,
+      "price": 8.9,
+      "d1": 1.36,
+      "w1": 4.7,
+      "m1": -2.83,
+      "ytd": 3.48,
+      "y1": 8.27
      }
     },
     {
@@ -8849,13 +8856,13 @@
      "label": "Componenta",
      "group": "Perusteollisuus",
      "values": {
-      "mcap": 85.4,
-      "price": 8.64,
-      "d1": -2.48,
-      "w1": 11.34,
-      "m1": 22.37,
-      "ytd": 96.36,
-      "y1": 100.93
+      "mcap": 85.6,
+      "price": 8.66,
+      "d1": -2.25,
+      "w1": 11.59,
+      "m1": 22.66,
+      "ytd": 96.81,
+      "y1": 101.39
      }
     },
     {
@@ -8863,13 +8870,27 @@
      "label": "Sotkamo Silver",
      "group": "Perusteollisuus",
      "values": {
-      "mcap": 84.1,
-      "price": 0.261,
-      "d1": 2.35,
-      "w1": 14.97,
-      "m1": -1.87,
-      "ytd": 35.51,
-      "y1": 127.74
+      "mcap": 83.1,
+      "price": 0.258,
+      "d1": 1.17,
+      "w1": 13.65,
+      "m1": -3,
+      "ytd": 33.95,
+      "y1": 125.13
+     }
+    },
+    {
+     "key": "ORTHEX",
+     "label": "Orthex",
+     "group": "Kulutustavarat",
+     "values": {
+      "mcap": 80.8,
+      "price": 4.55,
+      "d1": 1.33,
+      "w1": 0.66,
+      "m1": 9.9,
+      "ytd": -2.15,
+      "y1": -2.15
      }
     },
     {
@@ -8884,20 +8905,6 @@
       "m1": 0,
       "ytd": -7.98,
       "y1": -8.41
-     }
-    },
-    {
-     "key": "ORTHEX",
-     "label": "Orthex",
-     "group": "Kulutustavarat",
-     "values": {
-      "mcap": 79.7,
-      "price": 4.49,
-      "d1": 0,
-      "w1": -0.66,
-      "m1": 8.45,
-      "ytd": -3.44,
-      "y1": -3.44
      }
     },
     {
@@ -8919,13 +8926,13 @@
      "label": "Luotea",
      "group": "Yleishyödylliset",
      "values": {
-      "mcap": 75.3,
-      "price": 1.94,
-      "d1": -0.81,
-      "w1": -0.71,
-      "m1": 2.75,
-      "ytd": -81.73,
-      "y1": -80.54
+      "mcap": 75.1,
+      "price": 1.936,
+      "d1": -1.02,
+      "w1": -0.92,
+      "m1": 2.54,
+      "ytd": -81.77,
+      "y1": -80.58
      }
     },
     {
@@ -8933,13 +8940,13 @@
      "label": "Apetit",
      "group": "Päivittäistavarat",
      "values": {
-      "mcap": 72.7,
-      "price": 11.5,
-      "d1": 1.76,
-      "w1": -0.43,
-      "m1": -2.95,
-      "ytd": -16.96,
-      "y1": -18.14
+      "mcap": 72.3,
+      "price": 11.45,
+      "d1": 1.32,
+      "w1": -0.86,
+      "m1": -3.37,
+      "ytd": -17.32,
+      "y1": -18.5
      }
     },
     {
@@ -8947,13 +8954,13 @@
      "label": "Boreo",
      "group": "Teollisuus",
      "values": {
-      "mcap": 71.3,
-      "price": 26.4,
-      "d1": 0,
-      "w1": -3.64,
-      "m1": -2.22,
-      "ytd": 88.57,
-      "y1": 86.57
+      "mcap": 71.6,
+      "price": 26.5,
+      "d1": 0.37,
+      "w1": -3.28,
+      "m1": -1.85,
+      "ytd": 89.28,
+      "y1": 87.27
      }
     },
     {
@@ -8961,13 +8968,13 @@
      "label": "Nightingale Health",
      "group": "Terveydenhuolto",
      "values": {
-      "mcap": 69.1,
-      "price": 1.7,
-      "d1": -8.84,
-      "w1": 0,
-      "m1": 20.99,
-      "ytd": -17.07,
-      "y1": -23.42
+      "mcap": 70.7,
+      "price": 1.74,
+      "d1": -6.7,
+      "w1": 2.35,
+      "m1": 23.84,
+      "ytd": -15.12,
+      "y1": -21.62
      }
     },
     {
@@ -8975,13 +8982,13 @@
      "label": "Sitowise Group",
      "group": "Teollisuus",
      "values": {
-      "mcap": 62.2,
-      "price": 1.735,
-      "d1": 0.28,
-      "w1": -6.72,
-      "m1": -20.77,
-      "ytd": -33.01,
-      "y1": -22.54
+      "mcap": 62.4,
+      "price": 1.74,
+      "d1": 0.57,
+      "w1": -6.45,
+      "m1": -20.54,
+      "ytd": -32.81,
+      "y1": -22.32
      }
     },
     {
@@ -8989,27 +8996,13 @@
      "label": "Afarak Group",
      "group": "Perusteollisuus",
      "values": {
-      "mcap": 60.1,
-      "price": 0.217,
-      "d1": 1.87,
-      "w1": 1.4,
-      "m1": -7.26,
-      "ytd": -15.89,
-      "y1": -15.23
-     }
-    },
-    {
-     "key": "KAMUX",
-     "label": "Kamux",
-     "group": "Kulutustavarat",
-     "values": {
-      "mcap": 60,
-      "price": 1.5,
-      "d1": 1.48,
-      "w1": 2.04,
-      "m1": 18.48,
-      "ytd": -30.87,
-      "y1": -26.65
+      "mcap": 60.9,
+      "price": 0.22,
+      "d1": 3.28,
+      "w1": 2.8,
+      "m1": -5.98,
+      "ytd": -14.72,
+      "y1": -14.06
      }
     },
     {
@@ -9017,27 +9010,27 @@
      "label": "Suominen",
      "group": "Päivittäistavarat",
      "values": {
-      "mcap": 58.9,
-      "price": 0.435,
-      "d1": 4.56,
-      "w1": -7.44,
-      "m1": -13,
-      "ytd": -60.85,
-      "y1": -57.27
+      "mcap": 60.8,
+      "price": 0.449,
+      "d1": 7.93,
+      "w1": -4.46,
+      "m1": -10.19,
+      "ytd": -59.59,
+      "y1": -55.9
      }
     },
     {
-     "key": "RAP1V",
-     "label": "Rapala VMC",
+     "key": "KAMUX",
+     "label": "Kamux",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 53.8,
-      "price": 1.38,
-      "d1": -0.36,
-      "w1": 0,
-      "m1": -17.85,
-      "ytd": 7.81,
-      "y1": 10.4
+      "mcap": 60.3,
+      "price": 1.506,
+      "d1": 1.89,
+      "w1": 2.44,
+      "m1": 18.95,
+      "ytd": -30.59,
+      "y1": -26.35
      }
     },
     {
@@ -9045,13 +9038,27 @@
      "label": "Teleste",
      "group": "Tietoliikenne",
      "values": {
-      "mcap": 53.5,
-      "price": 2.82,
-      "d1": -1.05,
-      "w1": -2.08,
-      "m1": -15.31,
-      "ytd": -25,
-      "y1": -26.17
+      "mcap": 55.1,
+      "price": 2.9,
+      "d1": 1.75,
+      "w1": 0.69,
+      "m1": -12.91,
+      "ytd": -22.87,
+      "y1": -24.08
+     }
+    },
+    {
+     "key": "RAP1V",
+     "label": "Rapala VMC",
+     "group": "Kulutustavarat",
+     "values": {
+      "mcap": 53.2,
+      "price": 1.365,
+      "d1": -1.44,
+      "w1": -1.08,
+      "m1": -18.74,
+      "ytd": 6.64,
+      "y1": 9.2
      }
     },
     {
@@ -9075,7 +9082,7 @@
      "values": {
       "mcap": 48.2,
       "price": 0.812,
-      "d1": null,
+      "d1": 0,
       "w1": 0,
       "m1": -2.16,
       "ytd": -13.8,
@@ -9087,13 +9094,13 @@
      "label": "Aspocomp Group",
      "group": "Teknologia",
      "values": {
-      "mcap": 47.1,
-      "price": 6.26,
-      "d1": 0,
-      "w1": 0,
-      "m1": -3.69,
-      "ytd": 23.22,
-      "y1": 21.31
+      "mcap": 46.8,
+      "price": 6.22,
+      "d1": -0.63,
+      "w1": -0.63,
+      "m1": -4.3,
+      "ytd": 22.44,
+      "y1": 20.54
      }
     },
     {
@@ -9115,27 +9122,13 @@
      "label": "Glaston",
      "group": "Teollisuus",
      "values": {
-      "mcap": 40.9,
-      "price": 0.97,
-      "d1": -0.2,
-      "w1": 2.1,
-      "m1": -2.02,
-      "ytd": -14,
-      "y1": -12.61
-     }
-    },
-    {
-     "key": "SAGCV",
-     "label": "Saga Furs Oyj C",
-     "group": "Kulutustavarat",
-     "values": {
-      "mcap": 39.2,
-      "price": 14.45,
-      "d1": 1.4,
-      "w1": -0.34,
-      "m1": -3.65,
-      "ytd": 124.8,
-      "y1": 123.07
+      "mcap": 41,
+      "price": 0.972,
+      "d1": 0,
+      "w1": 2.31,
+      "m1": -1.81,
+      "ytd": -13.82,
+      "y1": -12.43
      }
     },
     {
@@ -9153,17 +9146,31 @@
      }
     },
     {
+     "key": "SAGCV",
+     "label": "Saga Furs Oyj C",
+     "group": "Kulutustavarat",
+     "values": {
+      "mcap": 38.9,
+      "price": 14.4,
+      "d1": 1.05,
+      "w1": -1.03,
+      "m1": -4.31,
+      "ytd": 123.25,
+      "y1": 121.53
+     }
+    },
+    {
      "key": "NLG1V",
      "label": "Nurminen Logistics",
      "group": "Teollisuus",
      "values": {
-      "mcap": 36.2,
-      "price": 0.447,
-      "d1": -0.22,
-      "w1": -0.66,
-      "m1": -13.03,
-      "ytd": -52.79,
-      "y1": -53.09
+      "mcap": 36.3,
+      "price": 0.448,
+      "d1": 0,
+      "w1": -0.44,
+      "m1": -12.84,
+      "ytd": -52.69,
+      "y1": -52.99
      }
     },
     {
@@ -9171,13 +9178,13 @@
      "label": "Optomed",
      "group": "Terveydenhuolto",
      "values": {
-      "mcap": 34.2,
-      "price": 1.592,
-      "d1": 2.05,
-      "w1": 7.27,
-      "m1": 12.9,
-      "ytd": -57.77,
-      "y1": -57.14
+      "mcap": 34,
+      "price": 1.582,
+      "d1": 1.41,
+      "w1": 6.6,
+      "m1": 12.19,
+      "ytd": -58.03,
+      "y1": -57.41
      }
     },
     {
@@ -9185,13 +9192,13 @@
      "label": "Wulff-Yhtiöt",
      "group": "Teollisuus",
      "values": {
-      "mcap": 28,
-      "price": 4.05,
-      "d1": -3.11,
-      "w1": 1.25,
-      "m1": -4.7,
-      "ytd": 1.75,
-      "y1": 8.87
+      "mcap": 28.8,
+      "price": 4.17,
+      "d1": -0.23,
+      "w1": 4.25,
+      "m1": -1.88,
+      "ytd": 4.77,
+      "y1": 12.09
      }
     },
     {
@@ -9213,13 +9220,13 @@
      "label": "Robit",
      "group": "Teollisuus",
      "values": {
-      "mcap": 23.6,
-      "price": 1.115,
-      "d1": -0.44,
-      "w1": 0.9,
-      "m1": -7.08,
-      "ytd": 4.2,
-      "y1": 0.9
+      "mcap": 23.5,
+      "price": 1.11,
+      "d1": -0.89,
+      "w1": 0.45,
+      "m1": -7.49,
+      "ytd": 3.73,
+      "y1": 0.45
      }
     },
     {
@@ -9227,13 +9234,13 @@
      "label": "Tulikivi",
      "group": "Teollisuus",
      "values": {
-      "mcap": 23,
-      "price": 0.44,
-      "d1": -3.5,
-      "w1": -0.22,
-      "m1": -9.65,
-      "ytd": -10.75,
-      "y1": -5.78
+      "mcap": 23.2,
+      "price": 0.445,
+      "d1": -2.41,
+      "w1": 0.9,
+      "m1": -8.62,
+      "ytd": -9.73,
+      "y1": -4.71
      }
     },
     {
@@ -9242,12 +9249,12 @@
      "group": "Terveydenhuolto",
      "values": {
       "mcap": 22.9,
-      "price": 1.875,
-      "d1": -1.83,
-      "w1": -3.84,
-      "m1": -11.13,
-      "ytd": -49.18,
-      "y1": -47.33
+      "price": 1.87,
+      "d1": -2.09,
+      "w1": -4.1,
+      "m1": -11.37,
+      "ytd": -49.32,
+      "y1": -47.47
      }
     },
     {
@@ -9255,13 +9262,13 @@
      "label": "Ovaro Kiinteistösijoitus",
      "group": "Kiinteistöt",
      "values": {
-      "mcap": 22.5,
-      "price": 2.62,
-      "d1": -0.75,
-      "w1": -2.96,
-      "m1": -5.75,
-      "ytd": -18.63,
-      "y1": -24.92
+      "mcap": 22.7,
+      "price": 2.64,
+      "d1": 0,
+      "w1": -2.22,
+      "m1": -5.03,
+      "ytd": -18.01,
+      "y1": -24.35
      }
     },
     {
@@ -9269,13 +9276,13 @@
      "label": "Reka Industrial",
      "group": "Teollisuus",
      "values": {
-      "mcap": 21.9,
-      "price": 3.72,
-      "d1": 0,
-      "w1": 0.54,
-      "m1": -4.61,
-      "ytd": -14.28,
-      "y1": -14.48
+      "mcap": 22.1,
+      "price": 3.75,
+      "d1": 0.8,
+      "w1": 1.35,
+      "m1": -3.84,
+      "ytd": -13.59,
+      "y1": -13.79
      }
     },
     {
@@ -9283,13 +9290,13 @@
      "label": "Siili Solutions",
      "group": "Teknologia",
      "values": {
-      "mcap": 20,
-      "price": 2.46,
-      "d1": 1.65,
-      "w1": 0.4,
-      "m1": -5.01,
-      "ytd": -46.86,
-      "y1": -47.99
+      "mcap": 20.2,
+      "price": 2.48,
+      "d1": 2.47,
+      "w1": 1.22,
+      "m1": -4.24,
+      "ytd": -46.43,
+      "y1": -47.56
      }
     },
     {
@@ -9297,13 +9304,13 @@
      "label": "Wetteri",
      "group": "Kulutustavarat",
      "values": {
-      "mcap": 19.2,
-      "price": 0.1185,
-      "d1": -16.54,
-      "w1": 4.86,
-      "m1": -23.54,
-      "ytd": -31.7,
-      "y1": -36.11
+      "mcap": 19.4,
+      "price": 0.12,
+      "d1": -15.49,
+      "w1": 6.19,
+      "m1": -22.58,
+      "ytd": -30.83,
+      "y1": -35.3
      }
     },
     {
@@ -9325,13 +9332,13 @@
      "label": "Eezy",
      "group": "Teollisuus",
      "values": {
-      "mcap": 17.3,
-      "price": 0.1385,
-      "d1": -1.07,
-      "w1": -1.42,
-      "m1": -15.54,
-      "ytd": -47.89,
-      "y1": -51.87
+      "mcap": 17.2,
+      "price": 0.1375,
+      "d1": -1.78,
+      "w1": -2.13,
+      "m1": -16.15,
+      "ytd": -48.27,
+      "y1": -52.22
      }
     },
     {
@@ -9367,13 +9374,13 @@
      "label": "Alisa Pankki",
      "group": "Rahoitus",
      "values": {
-      "mcap": 14.7,
-      "price": 0.098,
-      "d1": -0.2,
-      "w1": -6.66,
-      "m1": -10.5,
-      "ytd": -57.01,
-      "y1": -57.2
+      "mcap": 14.9,
+      "price": 0.099,
+      "d1": 0.81,
+      "w1": -5.71,
+      "m1": -9.58,
+      "ytd": -56.57,
+      "y1": -56.76
      }
     },
     {
@@ -9382,12 +9389,12 @@
      "group": "Kulutustavarat",
      "values": {
       "mcap": 13.5,
-      "price": 2.28,
-      "d1": 1.78,
-      "w1": 1.33,
-      "m1": -6.93,
-      "ytd": -20.83,
-      "y1": -20
+      "price": 2.29,
+      "d1": 2.23,
+      "w1": 1.77,
+      "m1": -6.53,
+      "ytd": -20.48,
+      "y1": -19.64
      }
     },
     {
@@ -9423,13 +9430,13 @@
      "label": "Kesla",
      "group": "Teollisuus",
      "values": {
-      "mcap": 9,
-      "price": 3.5,
-      "d1": -1.68,
-      "w1": -3.58,
-      "m1": -5.4,
-      "ytd": 52.17,
-      "y1": 37.79
+      "mcap": 8.9,
+      "price": 3.45,
+      "d1": -3.08,
+      "w1": -4.95,
+      "m1": -6.75,
+      "ytd": 50,
+      "y1": 35.82
      }
     },
     {
@@ -9437,13 +9444,13 @@
      "label": "QPR Software",
      "group": "Teknologia",
      "values": {
-      "mcap": 9,
-      "price": 0.455,
-      "d1": 6.8,
-      "w1": -5.6,
-      "m1": -9.72,
-      "ytd": -45.44,
-      "y1": -51.8
+      "mcap": 8.9,
+      "price": 0.45,
+      "d1": 5.63,
+      "w1": -6.63,
+      "m1": -10.71,
+      "ytd": -46.04,
+      "y1": -52.33
      }
     },
     {
@@ -9475,6 +9482,20 @@
      }
     },
     {
+     "key": "DIGIGR",
+     "label": "Digitalist Group",
+     "group": "Teknologia",
+     "values": {
+      "mcap": 3.9,
+      "price": 1.4,
+      "d1": -0.7,
+      "w1": -5.4,
+      "m1": -9.96,
+      "ytd": -37.77,
+      "y1": -51.99
+     }
+    },
+    {
      "key": "TRH1V",
      "label": "Trainers´ House",
      "group": "Teknologia",
@@ -9486,20 +9507,6 @@
       "m1": -11.76,
       "ytd": -25.61,
       "y1": -31.81
-     }
-    },
-    {
-     "key": "DIGIGR",
-     "label": "Digitalist Group",
-     "group": "Teknologia",
-     "values": {
-      "mcap": 3.7,
-      "price": 1.35,
-      "d1": -4.25,
-      "w1": -8.78,
-      "m1": -13.18,
-      "ytd": -40,
-      "y1": -53.71
      }
     }
    ]
