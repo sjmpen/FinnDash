@@ -1,6 +1,6 @@
 {
  "tab": "overview",
- "generated": "2026-12-01T07:20:41.256Z",
+ "generated": "2026-12-08T16:40:05.201Z",
  "series": {
   "cpi.yoy": {
    "id": "cpi.yoy",
@@ -5205,5 +5205,10 @@
    ]
   }
  },
- "errors": []
+ "errors": [
+  {
+   "id": "rates",
+   "message": "503 Service Temporarily Unavailable"
+  }
+ ]
 }
