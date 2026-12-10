@@ -1,6 +1,6 @@
 {
  "tab": "trade",
- "generated": "2026-11-27T15:02:31.033Z",
+ "generated": "2026-12-10T20:51:08.092Z",
  "series": {
   "goods.exports": {
    "id": "goods.exports",
@@ -6286,5 +6286,18 @@
    ]
   }
  },
- "errors": []
+ "errors": [
+  {
+   "id": "goods",
+   "message": "502 Bad Gateway"
+  },
+  {
+   "id": "partners",
+   "message": "502 Bad Gateway"
+  },
+  {
+   "id": "products",
+   "message": "502 Bad Gateway"
+  }
+ ]
 }
