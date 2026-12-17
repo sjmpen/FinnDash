@@ -1,6 +1,6 @@
 {
  "tab": "stocks",
- "generated": "2026-12-17T12:58:23.055Z",
+ "generated": "2026-12-17T20:50:46.796Z",
  "series": {
   "helsinki.omxh25": {
    "id": "helsinki.omxh25",
@@ -9503,5 +9503,22 @@
    ]
   }
  },
- "errors": []
+ "errors": [
+  {
+   "id": "helsinki",
+   "message": "fetch failed"
+  },
+  {
+   "id": "markets",
+   "message": "fetch failed"
+  },
+  {
+   "id": "sectors",
+   "message": "fetch failed"
+  },
+  {
+   "id": "companies",
+   "message": "fetch failed"
+  }
+ ]
 }
