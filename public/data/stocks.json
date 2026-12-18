@@ -1,6 +1,6 @@
 {
  "tab": "stocks",
- "generated": "2026-12-17T20:50:46.796Z",
+ "generated": "2026-12-18T11:16:59.846Z",
  "series": {
   "helsinki.omxh25": {
    "id": "helsinki.omxh25",
@@ -6546,7 +6546,7 @@
     "name": "Tilastokeskus",
     "table": "StatFin rtp/11n9",
     "url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__rtp/11n9.px/",
-    "updated": "2026-09-30T05:00:00Z"
+    "updated": "2026-12-18T06:00:00Z"
    },
    "data": [
     ["2000-Q1", 68.25],
@@ -6653,8 +6653,9 @@
     ["2025-Q2", 52.95],
     ["2025-Q3", 53.22],
     ["2025-Q4", 54.5],
-    ["2026-Q1", 54.14],
-    ["2026-Q2", 56.76]
+    ["2026-Q1", 54.16],
+    ["2026-Q2", 56.76],
+    ["2026-Q3", 55.13]
    ]
   },
   "ownership.households": {
@@ -6666,7 +6667,7 @@
     "name": "Tilastokeskus",
     "table": "StatFin rtp/11n9",
     "url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__rtp/11n9.px/",
-    "updated": "2026-09-30T05:00:00Z"
+    "updated": "2026-12-18T06:00:00Z"
    },
    "data": [
     ["2000-Q1", 10.43],
@@ -6774,7 +6775,8 @@
     ["2025-Q3", 19.37],
     ["2025-Q4", 18.53],
     ["2026-Q1", 18.27],
-    ["2026-Q2", 17.23]
+    ["2026-Q2", 17.23],
+    ["2026-Q3", 17.79]
    ]
   },
   "ownership.government": {
@@ -6786,7 +6788,7 @@
     "name": "Tilastokeskus",
     "table": "StatFin rtp/11n9",
     "url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__rtp/11n9.px/",
-    "updated": "2026-09-30T05:00:00Z"
+    "updated": "2026-12-18T06:00:00Z"
    },
    "data": [
     ["2000-Q1", 11.59],
@@ -6894,7 +6896,8 @@
     ["2025-Q3", 14.46],
     ["2025-Q4", 14.75],
     ["2026-Q1", 15.83],
-    ["2026-Q2", 15.23]
+    ["2026-Q2", 15.23],
+    ["2026-Q3", 15.86]
    ]
   },
   "ownership.financial": {
@@ -6906,7 +6909,7 @@
     "name": "Tilastokeskus",
     "table": "StatFin rtp/11n9",
     "url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__rtp/11n9.px/",
-    "updated": "2026-09-30T05:00:00Z"
+    "updated": "2026-12-18T06:00:00Z"
    },
    "data": [
     ["2000-Q1", 3.8],
@@ -7013,8 +7016,9 @@
     ["2025-Q2", 7.42],
     ["2025-Q3", 7.53],
     ["2025-Q4", 7.09],
-    ["2026-Q1", 6.69],
-    ["2026-Q2", 6.24]
+    ["2026-Q1", 6.66],
+    ["2026-Q2", 6.23],
+    ["2026-Q3", 6.27]
    ]
   },
   "ownership.companies": {
@@ -7026,7 +7030,7 @@
     "name": "Tilastokeskus",
     "table": "StatFin rtp/11n9",
     "url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__rtp/11n9.px/",
-    "updated": "2026-09-30T05:00:00Z"
+    "updated": "2026-12-18T06:00:00Z"
    },
    "data": [
     ["2000-Q1", 5.92],
@@ -7134,7 +7138,8 @@
     ["2025-Q3", 5.42],
     ["2025-Q4", 5.13],
     ["2026-Q1", 5.08],
-    ["2026-Q2", 4.55]
+    ["2026-Q2", 4.55],
+    ["2026-Q3", 4.96]
    ]
   },
   "ownership.total_value": {
@@ -7146,7 +7151,7 @@
     "name": "Tilastokeskus",
     "table": "StatFin rtp/11n9",
     "url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__rtp/11n9.px/",
-    "updated": "2026-09-30T05:00:00Z"
+    "updated": "2026-12-18T06:00:00Z"
    },
    "data": [
     ["2000-Q1", 393066],
@@ -7253,8 +7258,9 @@
     ["2025-Q2", 272341],
     ["2025-Q3", 283916],
     ["2025-Q4", 319659],
-    ["2026-Q1", 322342],
-    ["2026-Q2", 352438]
+    ["2026-Q1", 322340],
+    ["2026-Q2", 352389],
+    ["2026-Q3", 356769]
    ]
   }
  },
