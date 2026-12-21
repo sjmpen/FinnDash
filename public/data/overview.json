@@ -1,6 +1,6 @@
 {
  "tab": "overview",
- "generated": "2026-12-18T11:16:08.021Z",
+ "generated": "2026-12-21T12:56:24.596Z",
  "series": {
   "cpi.yoy": {
    "id": "cpi.yoy",
@@ -3315,7 +3315,7 @@
     "name": "Tilastokeskus",
     "table": "StatFin kony/13fb",
     "url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__kony/13fb.px/",
-    "updated": "2026-11-18T06:00:00Z"
+    "updated": "2026-12-21T06:00:00Z"
    },
    "data": [
     ["2005-01", 2410],
@@ -3579,7 +3579,8 @@
     ["2026-07", 3999],
     ["2026-08", 4021],
     ["2026-09", 4076],
-    ["2026-10", 4092]
+    ["2026-10", 4092],
+    ["2026-11", 4185]
    ]
   },
   "bankruptcies.monthly": {
@@ -3591,7 +3592,7 @@
     "name": "Tilastokeskus",
     "table": "StatFin kony/13fb",
     "url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__kony/13fb.px/",
-    "updated": "2026-11-18T06:00:00Z"
+    "updated": "2026-12-21T06:00:00Z"
    },
    "data": [
     ["2005-01", 223],
@@ -3855,7 +3856,8 @@
     ["2026-07", 243],
     ["2026-08", 296],
     ["2026-09", 344],
-    ["2026-10", 364]
+    ["2026-10", 364],
+    ["2026-11", 414]
    ]
   },
   "debt.gdp_ratio": {
