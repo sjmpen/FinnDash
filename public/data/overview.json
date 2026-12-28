@@ -1,6 +1,6 @@
 {
  "tab": "overview",
- "generated": "2026-12-22T12:39:32.513Z",
+ "generated": "2026-12-28T14:12:19.452Z",
  "series": {
   "cpi.yoy": {
    "id": "cpi.yoy",
@@ -2825,7 +2825,7 @@
     "name": "Tilastokeskus",
     "table": "StatFin kbar/11cc",
     "url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__kbar/11cc.px/",
-    "updated": "2026-11-27T06:00:00Z"
+    "updated": "2026-12-28T06:00:00Z"
    },
    "data": [
     ["2000-01", 3.6],
@@ -3150,7 +3150,8 @@
     ["2026-08", -3],
     ["2026-09", -4.9],
     ["2026-10", -9.7],
-    ["2026-11", -11.2]
+    ["2026-11", -11.2],
+    ["2026-12", -8.4]
    ]
   },
   "wages.nominal_yoy": {
